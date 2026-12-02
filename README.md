@@ -1,2 +1,5 @@
 # cache-watch
-Lightweight PHP utilities and helpers (cache-watch)
+
+Lightweight `PHP` utilities maintained by @maddoughlynxhq.
+
+- Focus: Frontend performance, fonts, and layout that does not shift.
